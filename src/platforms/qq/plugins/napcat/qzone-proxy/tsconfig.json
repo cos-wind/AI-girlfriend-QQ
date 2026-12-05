@@ -1,0 +1,10 @@
+{
+  "extends": "../../../../../../dev/deploy/qzone/tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "include": [
+    "src"
+  ]
+}

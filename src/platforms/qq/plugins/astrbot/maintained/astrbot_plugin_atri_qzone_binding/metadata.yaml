@@ -1,0 +1,5 @@
+name: atri_qzone_binding
+display_name: QQ空间账号绑定
+version: v0.3.3
+author: ATRI
+desc: 双账号 QQ空间路由，隔离客户端、Cookie、草稿与空间自主选题、评论回复

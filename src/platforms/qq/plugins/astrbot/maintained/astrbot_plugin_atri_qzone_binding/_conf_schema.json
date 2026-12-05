@@ -1,0 +1,140 @@
+{
+  "platform_id": {
+    "type": "string",
+    "default": "atri-plugin-dsh",
+    "description": "固定的平台连接"
+  },
+  "account": {
+    "type": "string",
+    "default": "",
+    "description": "面板默认账号（保留已有 SnowLuma）"
+  },
+  "accounts": {
+    "type": "list",
+    "default": [],
+    "description": "显式绑定：平台ID=QQ，分别隔离空间会话和草稿"
+  },
+  "autonomy": {
+    "type": "object",
+    "description": "QQ空间自主互动（每个账号独立，默认关闭）",
+    "items": {
+      "dsh": {
+        "type": "object",
+        "description": "SnowLuma / DSH",
+        "items": {
+          "enabled": {
+            "type": "bool",
+            "default": false,
+            "description": "开启后实际发表/回复；建议先用 /空间自主 预演"
+          },
+          "publish": {
+            "type": "bool",
+            "default": true,
+            "description": "自主选题发表说说"
+          },
+          "reply_mentions": {
+            "type": "bool",
+            "default": true,
+            "description": "回复自己说说下的新评论、可见动态中提到自己的内容"
+          },
+          "comment_friends": {
+            "type": "bool",
+            "default": false,
+            "description": "自主选择好友说说评论"
+          },
+          "poll_seconds": {
+            "type": "int",
+            "default": 180,
+            "description": "检查间隔秒数，最低60"
+          },
+          "publish_interval_minutes": {
+            "type": "int",
+            "default": 360,
+            "description": "最短发表间隔分钟，模型可选择不发"
+          },
+          "interaction_minutes": {
+            "type": "int",
+            "default": 10,
+            "description": "两次评论/回复的最短间隔分钟"
+          },
+          "provider_id": {
+            "type": "string",
+            "default": "",
+            "description": "显式模型ID；留空沿用空间插件模型"
+          },
+          "persona_id": {
+            "type": "string",
+            "default": "",
+            "description": "AstrBot人格ID，优先于下方手写人格"
+          },
+          "persona_prompt": {
+            "type": "text",
+            "default": "",
+            "description": "当前账号空间人格；未配置时拒绝生成，不自动冒用另一核心记忆"
+          }
+        }
+      },
+      "napcat": {
+        "type": "object",
+        "description": "NapCat / ATRI",
+        "items": {
+          "enabled": {
+            "type": "bool",
+            "default": false,
+            "description": "开启后实际发表/回复；建议先用 /空间自主 预演"
+          },
+          "publish": {
+            "type": "bool",
+            "default": true,
+            "description": "自主选题发表说说"
+          },
+          "reply_mentions": {
+            "type": "bool",
+            "default": true,
+            "description": "回复自己说说下的新评论、可见动态中提到自己的内容"
+          },
+          "comment_friends": {
+            "type": "bool",
+            "default": false,
+            "description": "自主选择好友说说评论"
+          },
+          "poll_seconds": {
+            "type": "int",
+            "default": 180,
+            "description": "检查间隔秒数，最低60"
+          },
+          "publish_interval_minutes": {
+            "type": "int",
+            "default": 360,
+            "description": "最短发表间隔分钟，模型可选择不发"
+          },
+          "interaction_minutes": {
+            "type": "int",
+            "default": 10,
+            "description": "两次评论/回复的最短间隔分钟"
+          },
+          "provider_id": {
+            "type": "string",
+            "default": "",
+            "description": "显式模型ID；留空沿用空间插件模型"
+          },
+          "persona_id": {
+            "type": "string",
+            "default": "",
+            "description": "AstrBot人格ID，优先于下方手写人格"
+          },
+          "persona_prompt": {
+            "type": "text",
+            "default": "",
+            "description": "当前账号空间人格；未配置时拒绝生成，不自动冒用另一核心记忆"
+          }
+        }
+      }
+    }
+  },
+  "active_platforms": {
+    "type": "list",
+    "default": [],
+    "description": "启用的已绑定平台；空列表兼容原绑定范围。当前仅启用 atri-plugin-napcat，DSH 使用 SnowLuma 接口。"
+  }
+}

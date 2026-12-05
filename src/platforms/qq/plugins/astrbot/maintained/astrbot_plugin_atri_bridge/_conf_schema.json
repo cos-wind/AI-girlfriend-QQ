@@ -1,0 +1,19 @@
+{
+  "ingress_accounts": {"type": "list", "default": [], "description": "插件入口账号绑定，每项为平台ID=QQ号；保留各自聊天核心，不启用宿主聊天"},
+  "proactive_all_contacts": {"type": "bool", "default": false, "description": "主动消息面向绑定 QQ 账号的全部好友和群；每五分钟同步，沿用插件免打扰和未回复限制"},
+  "proactive_history_account": {"type": "string", "default": "", "description": "主动消息历史绑定的机器人 QQ 号"},
+  "proactive_history_sessions": {"type": "list", "default": [], "description": "记录最近文本的主动会话 UMO 白名单；保留七天，不改变普通回复路由"},
+  "culture_bindings": {"type": "list", "default": [], "description": "群学习入口绑定，平台ID=QQ号；须与 ingress_accounts 一致，数据按账号和群隔离"},
+  "culture_enabled": {"type": "bool", "default": false, "description": "启用绑定 QQ 账号的群黑话与审核表达学习"},
+  "culture_account": {"type": "string", "default": "", "description": "群学习绑定的机器人 QQ 号；切换账号应使用独立接入实例和数据库"},
+  "capability_port": {"type": "int", "default": 0, "description": "共享工具本机端口，0 为关闭"},
+  "capability_token": {"type": "string", "default": "", "description": "共享工具本机鉴权密钥"},
+  "shared_tools": {"type": "list", "default": [], "description": "人工审查为不依赖事件的装饰器工具名。执行时 event=None；禁止加入群管等依赖身份或权限的工具"},
+  "enabled": {"type": "bool", "default": false, "description": "启用桥接（切换前关闭旧 QQ 回复进程）"},
+  "onebot_url": {"type": "string", "default": "", "description": "完整 QQ 核心的本机 WS 地址；留空保留旧文字桥接"},
+  "onebot_token": {"type": "string", "default": "", "description": "完整 QQ 核心本机连接密钥"},
+  "allow_groups": {"type": "bool", "default": true, "description": "回应群内 @；关闭后仅私聊"},
+  "core_url": {"type": "string", "default": "http://127.0.0.1:8795", "description": "本机 ATRI 核心 API 地址"},
+  "core_api_key": {"type": "string", "default": "", "description": "与核心 CORE_API_KEY 一致的本地密钥"},
+  "platform_ids": {"type": "list", "default": [], "description": "允许接管的 AstrBot aiocqhttp 实例 ID，必须明确填写"}
+}

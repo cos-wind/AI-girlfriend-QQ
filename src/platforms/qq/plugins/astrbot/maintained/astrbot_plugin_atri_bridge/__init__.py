@@ -1,0 +1,1 @@
+"""ATRI QQ bridge plugin."""

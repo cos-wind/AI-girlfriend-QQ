@@ -1,0 +1,5 @@
+name: atri_bridge
+display_name: ATRI 核心桥接
+desc: 将指定 QQ 实例的原始事件与发送回执接入 ATRI 统一聊天核心，兼容旧文字模式
+version: v0.4.0
+author: ATRI
